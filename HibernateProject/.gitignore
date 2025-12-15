@@ -1,0 +1,14 @@
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# Java
+bin/
+target/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
